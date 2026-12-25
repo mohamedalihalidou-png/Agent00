@@ -16,7 +16,7 @@ Checked against the live endpoints on 25 December 2026. Free endpoints change; w
 
 | Source | Covers | Note |
 |---|---|---|
-| Stooq | Daily prices for many markets | Served a browser check to scripts when tested, so it was left out. Its manual CSV download still works in a browser. |
+| Stooq | Daily prices for many markets | Served a browser check to scripts when tested, so it was left out. |
 | Alpha Vantage, Twelve Data, Polygon, Tiingo | Prices, fundamentals | Free tiers need a key and have daily limits. Ask the person for their key; never commit it. |
 | CoinGecko | Crypto prices and market caps, including dead coins | Free tier is rate limited. |
 | ALFRED | Macro series as first published | The fix for FRED's revision problem. |
